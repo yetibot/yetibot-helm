@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   yetibot:
   - apiVersion: v2
+    appVersion: 20261224.203511.a6e36a6
+    created: "2026-12-24T20:36:48.537032266Z"
+    dependencies:
+    - name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 12.1.6
+    description: Yetibot and its Postgresql dependency packaged as a Helm Chart
+    digest: 717ccf0283942421e9f6aaf9d4aff79f1f11c1cc19b1f494d50500675beb050b
+    home: https://github.com/yetibot/yetibot-helm
+    icon: https://yetibot.com/img/yetibot_logo.svg
+    maintainers:
+    - name: devth
+      url: https://devth.com
+    name: yetibot
+    type: application
+    urls:
+    - https://github.com/yetibot/yetibot-helm/releases/download/yetibot-1.0.336/yetibot-1.0.336.tgz
+    version: 1.0.336
+  - apiVersion: v2
     appVersion: 20261224.172909.9221ec5
     created: "2026-12-24T17:32:46.305182623Z"
     dependencies:
